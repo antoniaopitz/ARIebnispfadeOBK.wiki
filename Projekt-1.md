@@ -1,3 +1,3 @@
 Vision & Konzept - ARIebnispfad OBK
 
-Prozessdokumentation
+[Prozessdokumentation](https://github.com/antoniaopitz/ARIebnispfadeOBK/wiki/Prozessdokumentation)
