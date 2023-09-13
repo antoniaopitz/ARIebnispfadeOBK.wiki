@@ -1,0 +1,1 @@
+Foliensatz der Abschlusspräsi / Zusammenfassung, Kerninhalte für Future Outlook 
