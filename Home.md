@@ -1,4 +1,4 @@
-# Welcome to the ARIebnispfade OBK wiki! :wave: <br>
+# Willkommen im ARIebnispfade OBK Wiki! :wave: <br>
 
 ## Projekt 1 Vision & Konzept
 
