@@ -1,1 +1,1 @@
-AS
+### [Dateien des Seminars](https://github.com/antoniaopitz/ARIebnispfadeOBK/tree/46f4333768bb8c9e569725a00393bea5f98a3509/Advanced%20Seminar)
