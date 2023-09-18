@@ -24,7 +24,11 @@ Mit Hilfe mehrerer Methodenkarten wurden die Teilnehmenden in einem kleinen Work
 ### Aufgabenverteilung
 Basierend auf der Priorisierung der Methodenkarten und der Selbsteinschätzung der persönlichen "Superkraft" bzw. Kompetenz wurden erste Methoden an die jeweiligen Personen verteilt, die sich bis zum nächsten Projekttreffen damit beschäftigten.
 
-Priorisierung & Aufgabenverteilung in der Mastergruppe P1
+Priorisierung & Aufgabenverteilung in der Mastergruppe P1:
+* Similar Apps & Projects 
+* Hindering Factors
+* Unser Interface
+* Onboarding 
 
 
 
