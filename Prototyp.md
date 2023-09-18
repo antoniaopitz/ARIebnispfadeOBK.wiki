@@ -9,6 +9,7 @@
 
 
 <img width="175" src="https://github.com/antoniaopitz/ARIebnispfadeOBK/assets/76485510/a031b9b6-a5a5-4dfa-96fc-ca6c472409c5">
+
 <p>
 
 ### Spezifikation für die Willkommensseite des AR Spot:
@@ -20,7 +21,7 @@ Sich erfolgreich registrieren oder anmelden.
 Ohne Anmeldung fortsetzen.</p>
 
 
-***
+
 
 
 <img width="175" src="https://github.com/antoniaopitz/ARIebnispfadeOBK/assets/76485510/a031b9b6-a5a5-4dfa-96fc-ca6c472409c5">
@@ -33,9 +34,6 @@ Beschreibung: Auf der Willkommensseite eines AR Spots haben Nutzer:innen die Mö
 Exit-Kriterien: Nutzer:innen können die folgenden Aktionen auf der Willkommensseite des AR Spot-Prototyps ausführen:
 Sich erfolgreich registrieren oder anmelden.
 Ohne Anmeldung fortsetzen.</p>
-
-
-
 
 
 
