@@ -27,7 +27,7 @@ Projektbegleitend besuchte die Gruppe der Masterstudierenden das "Advanced Semin
 ## Phase 3 - Strategien, Methoden und Ansätze anwenden / iterieren
 
 * [📝  Treffen am 10.05.2023 ](https://github.com/antoniaopitz/ARIebnispfadeOBK/wiki/Projekttreffen-S6) 
-* [📝  Treffen am 24.05.2023 ](https://) 
+* [📝  Treffen am 24.05.2023 ](https://github.com/antoniaopitz/ARIebnispfadeOBK/wiki/Projekttreffen-S7) 
 * [📝  Treffen am 07.06.2023 ](https://) 
 
 ## Phase 4 - Ergebnisse erzielen, dokumentieren und reflektieren
