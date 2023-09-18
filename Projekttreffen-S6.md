@@ -1,3 +1,5 @@
+10.05.2023
+
 ### Ideensammlung Content 
 
 ### Ideensammlung und Recherche zu Plattformen und Core Functions 
