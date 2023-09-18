@@ -32,7 +32,7 @@ Projektbegleitend besuchte die Gruppe der Masterstudierenden das "Advanced Semin
 
 ## Phase 4 - Ergebnisse erzielen, dokumentieren und reflektieren
 
-* [📝  Treffen am 21.06.2023 ](https://) 
+* [📝  Treffen am 21.06.2023 ](https://github.com/antoniaopitz/ARIebnispfadeOBK/wiki/Projekttreffen-S9) 
 * [📝  Treffen am 05.07.2023 ](https://) 
 
 
