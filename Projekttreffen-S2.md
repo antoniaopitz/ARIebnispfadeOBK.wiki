@@ -1,4 +1,4 @@
-## S2 Treffen am 05.04.2023
+## Treffen am 05.04.2023
 
 ### Festlegung der Projektmitglieder 
 
