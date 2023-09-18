@@ -17,7 +17,7 @@ Projektbegleitend besuchte die Gruppe der Masterstudierenden das "Advanced Semin
 ## Phase 1 - Research // Team und Forschungsfrage finden
 
 * [📝  Kick-Off am 29.03.2023 ](https://github.com/antoniaopitz/ARIebnispfadeOBK/wiki/Kick-Off) 
-* [📝  Treffen am 05.04.2023 ](https://) 
+* [📝  Treffen am 05.04.2023 ](https://github.com/antoniaopitz/ARIebnispfadeOBK/wiki/Projekttreffen-S1) 
 * [📝  Treffen am 19.04.2023 ](https://) 
 
 ## Phase 2 - Strategien, Methoden und Ansätze finden / erproben
