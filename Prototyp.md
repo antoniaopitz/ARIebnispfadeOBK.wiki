@@ -148,7 +148,7 @@ _Exit-Kriterien:_
 ***
 
 
-<img width="175" src="">
+<img width="175" src="https://github.com/antoniaopitz/ARIebnispfadeOBK/assets/76485510/982f5e43-9c46-48b1-9724-8b576144faba">
 
 <p> 
 
@@ -174,6 +174,7 @@ Für Kommentarfunktion müssen Nutzer:innen regsitriert und angemldet sein.
 ***
 
 <img width="175" src="">
+
 
 <p> 
 
